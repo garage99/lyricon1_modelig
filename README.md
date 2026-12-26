@@ -8,7 +8,7 @@
 
 ## ダウンロード
 
-**[最新版をダウンロード（Mac用、version 0.1）](https://github.com/garage99/lyricon1_modelig/raw/main/download/Lyricon1-Modeling-Synthesizer-0.1-mac.zip)**
+**[最新版をダウンロード（Mac用、version 0.1）](download/Lyricon1-Modeling-Synthesizer-0.1-mac.zip?raw=true)**
 
 押すと `Lyricon1-Modeling-Synthesizer-0.1-mac.zip` のダウンロードが始まります。
 
@@ -62,7 +62,7 @@
 - アプリのソースコードは公開していません
 - 個人が作ったもので、Computone社とは関係ありません
 
-不具合や実機との違いに気づいたら、[Issues](https://github.com/garage99/lyricon1_modelig/issues)で教えてください。Macの機種、macOSの版、つないだMIDI機器、音色の名前があると助かります。
+不具合や実機との違いに気づいたら、[Issues](../../issues)で教えてください。Macの機種、macOSの版、つないだMIDI機器、音色の名前があると助かります。
 
 ---
 
@@ -70,7 +70,7 @@
 
 A software synthesizer for Mac that models the 1970s **Lyricon I** wind synthesizer (Computone) from its circuit diagram. Play it with a wind controller or a MIDI keyboard. The app is shown in English unless your Mac is set to Japanese.
 
-**[Download the latest version (Mac, version 0.1)](https://github.com/garage99/lyricon1_modelig/raw/main/download/Lyricon1-Modeling-Synthesizer-0.1-mac.zip)**
+**[Download the latest version (Mac, version 0.1)](download/Lyricon1-Modeling-Synthesizer-0.1-mac.zip?raw=true)**
 
 - **Requirements:** macOS 12 or later. Tested on Apple silicon (M4 Pro) only. It is built for Intel Macs too, but **has not been tested on one**. There is no Windows version, and none is planned.
 
